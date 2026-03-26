@@ -1,1 +1,7 @@
-# cloudflare-argo
+# Cloudflare argo Tunnel 多域名自动安装脚本 (支持 WS/gRPC/TCP)
+
+### 安装部署
+
+```yml
+bash <(curl -Ls https://raw.githubusercontent.com/hfboys/cloudflare-argo/install-argo.sh)
+```
