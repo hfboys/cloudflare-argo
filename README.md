@@ -1,4 +1,4 @@
-# Cloudflare argo Tunnel 多域名自动安装脚本 (支持 WS/gRPC/TCP)
+## Cloudflare Tunnel 多域名自动安装脚本 (支持 WS/gRPC/TCP)
 
 ### 安装部署
 
